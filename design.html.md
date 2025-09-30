@@ -1,4 +1,3 @@
-<body>
 <!--
 $Id: design.html,v 1.11 2003/03/05 19:57:54 ca Exp $
 -->
@@ -308,25 +307,3 @@ All rights reserved.
 By using this file, you agree to the terms and conditions set
 forth in the LICENSE.
 </font>
-</body>
-</html>
-<!--
-     FILE ARCHIVED ON 19:20:07 Jul 17, 2007 AND RETRIEVED FROM THE
-     INTERNET ARCHIVE ON 01:08:11 Sep 30, 2025.
-     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
-
-     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
-     SECTION 108(a)(3)).
--->
-<!--
-playback timings (ms):
-  captures_list: 0.548
-  exclusion.robots: 0.025
-  exclusion.robots.policy: 0.016
-  esindex: 0.012
-  cdx.remote: 57.069
-  LoadShardBlock: 107.909 (3)
-  PetaboxLoader3.datanode: 191.577 (4)
-  PetaboxLoader3.resolve: 198.978 (2)
-  load_resource: 323.28
--->
