@@ -1,7 +1,3 @@
-<html>
-<head>
-<title>Filtering Mail with Sendmail</title>
-</head>
 <body>
 <h1>Filtering Mail with Sendmail</h1>
  
