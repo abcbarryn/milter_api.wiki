@@ -115,7 +115,7 @@ communication channels between a site's filters, its MTAs, and other
 MTAs on the network:
 </p>
 <div align="center">
-<a name="figure-1"><img src="figure1.jpg" alt=""></a><br>
+<a name="figure-1">![figure1](https://github.com/user-attachments/assets/80dbdbf8-94df-49b8-af33-a53d95672826)</a><br>
 <b>Figure 1: A set of MTA's interacting with a set of filters.</b>
 </div>
 <p>
@@ -127,7 +127,7 @@ of library calls.  <a href="#figure-2">Figure 2</a> shows a single
 filter process processing messages from two MTAs:
 </p>
 <div align="center">
-<img src="figure2.jpg" alt=""><br>
+![figure2](https://github.com/user-attachments/assets/c2a43492-af2e-4d81-8010-579f711ed2b2)<br>
 <b>Figure 2: A filter handling simultaneous requests from two MTA's.</b>
 </div>
 <hr size="1">
