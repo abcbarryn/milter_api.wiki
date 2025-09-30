@@ -1,4 +1,3 @@
-<body>
 <!--
 $Id: overview.html,v 1.14 2003/03/05 19:57:54 ca Exp $
 -->
@@ -384,4 +383,3 @@ All rights reserved.
 By using this file, you agree to the terms and conditions set
 forth in the LICENSE.
 </font>
-</body>
