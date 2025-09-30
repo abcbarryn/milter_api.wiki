@@ -1,4 +1,3 @@
-<body>
 <h1>Filtering Mail with Sendmail</h1>
  
 <!--
@@ -192,25 +191,3 @@ All rights reserved.
 By using this file, you agree to the terms and conditions set
 forth in the LICENSE.
 </font>
-</body>
-</html>
-<!--
-     FILE ARCHIVED ON 22:39:27 Oct 09, 2007 AND RETRIEVED FROM THE
-     INTERNET ARCHIVE ON 01:02:21 Sep 30, 2025.
-     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
-
-     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
-     SECTION 108(a)(3)).
--->
-<!--
-playback timings (ms):
-  captures_list: 0.936
-  exclusion.robots: 0.077
-  exclusion.robots.policy: 0.058
-  esindex: 0.017
-  cdx.remote: 237.896
-  LoadShardBlock: 192.795 (3)
-  PetaboxLoader3.resolve: 151.05 (2)
-  PetaboxLoader3.datanode: 187.039 (4)
-  load_resource: 170.505
--->
